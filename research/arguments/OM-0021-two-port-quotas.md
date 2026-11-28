@@ -1,0 +1,21 @@
+# OM-0021 — Exact two-port leaf quota spectrum
+
+**State: PROOF_PENDING_REVIEW.** Reconstruction of M28-AG06-0002 (generalizing 0001). No priority claim. The written argument and independent exhaustive checker are supplied for review.
+
+Let N≥3, a<b two distinct vertices' labels in {0,...,N−1}, H a set of k unused labels outside {a,b}, and M a set of k distinct desired edge differences in {1,...,N−1}. Attach one new leaf at each h∈H to either port a or b, requiring that the multiset of new edge differences be exactly M. Then the set of possible numbers of leaves attached to b is empty, or
+
+{ f+2j+t : 0≤j≤s, 0≤t≤m },
+
+where f,s are nonnegative integers and m is either zero or one. These parameters can be computed by a graph peeling algorithm. The statement includes the empty hole set (f=s=m=0).
+
+**Proof.** Form a bipartite graph whose left vertices are the holes and whose right vertices are the desired differences. A hole h is adjacent to whichever of |h−a| and |h−b| belong to M; if these coincide, retain the information that either port is possible on that single adjacency. A feasible color assignment is exactly a perfect matching. An isolated vertex forces infeasibility. At any degree-one vertex its unique edge must occur in every perfect matching; commit it, delete its endpoints and continue. When a committed hole-color choice allows both ports, the hole must be the unique midpoint (a+b)/2. It contributes an independent optional 0 or 1 to the b-count. Other committed choices contribute a definite total f.
+
+The residual graph has equal part sizes and minimum degree two, if nonempty. Since every left degree is at most two, counting edges shows every right degree also equals two. Its components are alternating cycles. Regard each residual hole instead as an edge joining its two distinct colors. The resulting multigraph has degree two everywhere. We show the only possible cycles consist of two parallel edges.
+
+Put δ=b−a. An exterior hole offers a pair of colors {x,x+δ} with x>0; an interior nonmidpoint hole offers {x,δ−x} with 0<x<δ and x≠δ−x. In the simple graph of possible positive colors, the exterior connections form increasing paths of step δ in each congruence class modulo δ. The interior connections join the smallest positive elements of complementary nonzero congruence classes (r and δ−r), at most one join per such class. Thus even the full simple graph is a union of paths, and restricting to the available colors cannot introduce a cycle. A residual multigraph cycle must use two parallel edges. Two distinct exterior holes offering the same pair are a−x and b+x; two distinct interior holes offering the same pair are a+x and b−x. An exterior pair cannot equal an interior pair (the former has sum >δ, the latter sum δ). Therefore each parallel pair consists of two holes reflected about the midpoint. The reflection swaps their two port distances. To realize both distinct colors, the two holes must both choose a or both choose b. Each residual pair independently contributes zero or two to the quota. If there are s such pairs and m∈{0,1} optional midpoint choices, exactly the stated values are feasible, with no additional constraints. □
+
+**Algorithm.** Use incidence lists, a queue of vertices of degree at most one and remove each incidence only once. With indexed arrays the graph construction and peeling take O(N+k) time/space; the independent Python implementation uses dictionaries/sets and returns the three-parameter signature (expected linear dictionary cost), and can expand it into explicit feasible quotas. No generic matching optimization is needed.
+
+**Negative example.** With N=5, ports a=1 and b=3, holes {0,4} and missing differences {1,3}, a valid assignment exists but the b-quota can only be 0 or 2. The quota 1 is impossible. Thus ordinary matching feasibility does not guarantee prescribed leaf counts.
+
+**Reproduction.** [two_ports.py](../../algorithms/two_ports.py) implements the peeling, and `python -m experiments.two_port_checks` compares every small instance against literal enumeration of all port choices. A connected graceful core can use this result when its remaining labels and differences meet the stated contract, but selecting such a core for every tree remains unresolved.

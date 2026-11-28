@@ -1,0 +1,9 @@
+# AI disclosure / Declaración de uso de IA
+
+**This is an AI-assisted research preview, not a peer-reviewed human-authored paper collection.** OpenAI ChatGPT assisted in preparing the expositions, code, tests and editorial structure. Historical GTRE records describe multiple agents generating, challenging and revising arguments. Exact model/provider identities and dates for every historical record are not established; no complete provider inventory is claimed.
+
+The mathematical arguments may contain mistakes or omit relevant literature. The exact computational checks in the accompanying scripts apply only to their specified domains. Reconstruction and review by another AI are not human peer review. No institutional affiliation, academic credential, proof-assistant certification or independent human review is claimed unless documented for an individual result.
+
+The collection is prepared for open mathematics and education. It is not a corpus of conversations, internal prompts or raw model-output banks assembled for training competing AI systems. Provider terms and third-party rights still matter. The project maintainer must review and approve the public content before release; no human approval is implied by this document.
+
+**En español:** se utilizó IA de forma intensiva para formular, revisar, programar y organizar la investigación. No se afirma que los argumentos hayan recibido revisión académica humana. Las pruebas computacionales tienen dominios finitos explícitos y pueden coexistir con errores en argumentos universales. GTC continúa abierta. La responsabilidad y aprobación final de publicación corresponden al responsable autorizado, no a los agentes de IA.

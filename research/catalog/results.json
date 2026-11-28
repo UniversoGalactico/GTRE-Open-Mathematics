@@ -1,0 +1,834 @@
+[
+  {
+    "id": "OM-0000",
+    "title": "Graceful Tree Conjecture",
+    "state": "OPEN",
+    "kind": "conjecture",
+    "path": "research/open/GTC.md",
+    "sources": [
+      "Gallian DS6"
+    ],
+    "dependencies": [],
+    "reproduce": null
+  },
+  {
+    "id": "OM-0001",
+    "title": "Divisor quota irredundancy",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0001-divisor-independence.md",
+    "sources": [
+      "M28-AG08-0001",
+      "M28-AG09-0001"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.reproduce"
+  },
+  {
+    "id": "OM-0002",
+    "title": "Root reserve construction",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0002-root-reserve.md",
+    "sources": [
+      "M28-AG01-0001"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m unittest discover -s tests -v"
+  },
+  {
+    "id": "OM-0003",
+    "title": "Fixed-topology port criterion",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0003-fixed-topology-ports.md",
+    "sources": [
+      "M28-AG05-0001"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m unittest discover -s tests -v"
+  },
+  {
+    "id": "OM-0004",
+    "title": "Defect-one swap repair",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0004-defect-one.md",
+    "sources": [
+      "M28-AG03-0001"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.defect_barrier"
+  },
+  {
+    "id": "OM-0005",
+    "title": "Balanced parity quota",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "lemma",
+    "path": "research/arguments/OM-0005-parity.md",
+    "sources": [
+      "M27 lateral TWO-DIV §2.1"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.reproduce"
+  },
+  {
+    "id": "OM-0006",
+    "title": "Exact root-padding threshold",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0006-threshold-identity.md",
+    "sources": [
+      "M28-IV"
+    ],
+    "dependencies": [
+      "OM-0002"
+    ],
+    "reproduce": null
+  },
+  {
+    "id": "OM-0007",
+    "title": "Cubic-range consistent labels",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/preliminary/OM-0007-cubic-consistency.md",
+    "sources": [
+      "M28-II C1"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.reproduce"
+  },
+  {
+    "id": "OM-0008",
+    "title": "Bounded deterministic construction checks",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0008-reproduction.md",
+    "sources": [
+      "OM-0001",
+      "OM-0002",
+      "OM-0004",
+      "OM-0005",
+      "OM-0007"
+    ],
+    "dependencies": [
+      "OM-0001",
+      "OM-0002",
+      "OM-0004",
+      "OM-0005",
+      "OM-0007"
+    ],
+    "reproduce": "python -m experiments.reproduce --max-order 13"
+  },
+  {
+    "id": "OM-0009",
+    "title": "Forest saturation with surplus ports",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0009-forest-saturation.md",
+    "sources": [
+      "M27 AG05 T1",
+      "M26 forest saturation"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.extended_checks"
+  },
+  {
+    "id": "OM-0010",
+    "title": "Completion by leaves after repeated rank cut",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0010-repeated-cut-leaves.md",
+    "sources": [
+      "M27 AG06 T_LEAVES",
+      "M27 AG06 R_REPEAT"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.extended_checks"
+  },
+  {
+    "id": "OM-0011",
+    "title": "Symmetric class transitions for involutions",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0011-symmetric-involution-quotient.md",
+    "sources": [
+      "M24 AG01 T2"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.extended_checks"
+  },
+  {
+    "id": "OM-0012",
+    "title": "Finite differential tests of saturation, cuts and involutions",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0012-extended.md",
+    "sources": [
+      "OM-0009",
+      "OM-0010",
+      "OM-0011"
+    ],
+    "dependencies": [
+      "OM-0009",
+      "OM-0010",
+      "OM-0011"
+    ],
+    "reproduce": "python -m experiments.extended_checks"
+  },
+  {
+    "id": "OM-0013",
+    "title": "Consecutive folded projections and moment reconstruction",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0013-folded-modules.md",
+    "sources": [
+      "M27 AG09 T1–T6"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.structural_checks"
+  },
+  {
+    "id": "OM-0014",
+    "title": "Admissible cut geometry and compatibility",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0014-admissible-cuts.md",
+    "sources": [
+      "M27 AG10 C1 C3(part) C4"
+    ],
+    "dependencies": [
+      "OM-0010"
+    ],
+    "reproduce": "python -m experiments.structural_checks"
+  },
+  {
+    "id": "OM-0015",
+    "title": "Root-zero criterion for a two-star family",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0015-rooted-two-stars.md",
+    "sources": [
+      "M27 AG02 T7(individual) T8 T10",
+      "M15 historical criterion"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.structural_checks"
+  },
+  {
+    "id": "OM-0016",
+    "title": "Finite modular, cut and root-family checks",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0016-structural.md",
+    "sources": [
+      "OM-0013",
+      "OM-0014",
+      "OM-0015"
+    ],
+    "dependencies": [
+      "OM-0013",
+      "OM-0014",
+      "OM-0015"
+    ],
+    "reproduce": "python -m experiments.structural_checks"
+  },
+  {
+    "id": "OM-0017",
+    "title": "Exact divisibility-chain quotas by hierarchical quotient",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0017-divisibility-chains.md",
+    "sources": [
+      "M26 hierarchical quotients Q-TRANSFER Q-CHAIN"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.chain_checks"
+  },
+  {
+    "id": "OM-0018",
+    "title": "TWO-DIV parity coupling with one arbitrary divisor",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0018-two-div.md",
+    "sources": [
+      "M27 lateral TWO-DIV sections 2.1–2.5"
+    ],
+    "dependencies": [
+      "OM-0005",
+      "OM-0017"
+    ],
+    "reproduce": "python -m experiments.two_div_bases; C++17 score-two certificate in experiments/two_div_bases.cpp"
+  },
+  {
+    "id": "OM-0019",
+    "title": "Fixed residue-pair lifting obstruction",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0019-fixed-residue-pairs.md",
+    "sources": [
+      "M27 lateral ISING-PATH"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.fixed_pairs"
+  },
+  {
+    "id": "OM-0020",
+    "title": "Quotient-chain checks and two exhaustive assignment bases",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0020-quotient-bases.md",
+    "sources": [
+      "OM-0017",
+      "OM-0018",
+      "OM-0019"
+    ],
+    "dependencies": [
+      "OM-0017",
+      "OM-0018",
+      "OM-0019"
+    ],
+    "reproduce": "python -m experiments.chain_checks; python -m experiments.two_div_bases; python -m experiments.fixed_pairs; optional C++17 base"
+  },
+  {
+    "id": "OM-0021",
+    "title": "Exact two-port leaf quota spectrum",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0021-two-port-quotas.md",
+    "sources": [
+      "M28-AG06-0002"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.two_port_checks"
+  },
+  {
+    "id": "OM-0022",
+    "title": "Exhaustive small two-port quota comparison",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0022-two-port-checks.md",
+    "sources": [
+      "OM-0021"
+    ],
+    "dependencies": [
+      "OM-0021"
+    ],
+    "reproduce": "python -m experiments.two_port_checks"
+  },
+  {
+    "id": "OM-0023",
+    "title": "Unbounded feasible reconfiguration with three ports",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0023-three-port-reconfiguration.md",
+    "sources": [
+      "M28-AG06-0003"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.three_port_checks"
+  },
+  {
+    "id": "OM-0024",
+    "title": "Moment rigidity for count-balanced upward fans",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0024-multifan-rigidity.md",
+    "sources": [
+      "M28-AG07-0002"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.multifan_checks"
+  },
+  {
+    "id": "OM-0025",
+    "title": "Three-port and multifan finite checks",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0025-fans-and-reconfiguration.md",
+    "sources": [
+      "OM-0023",
+      "OM-0024"
+    ],
+    "dependencies": [
+      "OM-0023",
+      "OM-0024"
+    ],
+    "reproduce": "python -m experiments.three_port_checks; python -m experiments.multifan_checks"
+  },
+  {
+    "id": "OM-0026",
+    "title": "An exact grid coefficient counts graceful labelings",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0026-grid-coefficient.md",
+    "sources": [
+      "M01 AG06 §§1–3"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0027",
+    "title": "Signed determinant cancellation is not nonexistence",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0027-signed-cancellation.md",
+    "sources": [
+      "M01 AG06 §4"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0028",
+    "title": "Positive squarefree dynamic program for counting",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "algorithm",
+    "path": "research/arguments/OM-0028-squarefree-count.md",
+    "sources": [
+      "M01 AG06 §5"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0029",
+    "title": "Graceful counts are divisible by symmetry orbit size",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0029-automorphism-orbits.md",
+    "sources": [
+      "M01 AG06 §6"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0030",
+    "title": "Graceful labelings need not survive rank-compacted leaf deletion",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0030-leaf-deletion.md",
+    "sources": [
+      "M01 AG06 §5.1"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0031",
+    "title": "Exact alpha-block splice with prescribed ports",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0031-alpha-splice.md",
+    "sources": [
+      "M02 AG04 T1"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0032",
+    "title": "Adjacent graceful swaps preserve the entire cut profile",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0032-cut-profile.md",
+    "sources": [
+      "M03 AG06 T1–T2"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0033",
+    "title": "A graceful component has no unimodal cut profile",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0033-profile-barrier.md",
+    "sources": [
+      "M03 AG06 T3"
+    ],
+    "dependencies": [
+      "OM-0032"
+    ],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0034",
+    "title": "Graceful corona by parity doubling",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0034-corona.md",
+    "sources": [
+      "M03 AG06 T5"
+    ],
+    "dependencies": [
+      "OM-0032"
+    ],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0035",
+    "title": "Laurent symmetry criterion for consistent-label translations",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0035-translation.md",
+    "sources": [
+      "M18 AG01 T18.2"
+    ],
+    "dependencies": [
+      "OM-0006"
+    ],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0036",
+    "title": "A degree sequence admits a uniquely forced rainbow caterpillar",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0036-degree-order.md",
+    "sources": [
+      "M22 AG04 T11"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0037",
+    "title": "Exact rainbow matching capacity of triangular sums",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0037-extreme-matching.md",
+    "sources": [
+      "M23 principles T5"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0038",
+    "title": "Exact parity syndrome for defect at most one",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "lemma",
+    "path": "research/arguments/OM-0038-defect-syndrome.md",
+    "sources": [
+      "M24 AG01 T5"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0039",
+    "title": "Exact dyadic quotas do not force near-grace",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0039-dyadic-obstruction.md",
+    "sources": [
+      "M26 hierarchical quotients §2"
+    ],
+    "dependencies": [
+      "OM-0017"
+    ],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0040",
+    "title": "Fixed-order compression can require exponential range",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0040-order-compression.md",
+    "sources": [
+      "M17 T-M17.2–3"
+    ],
+    "dependencies": [
+      "OM-0006"
+    ],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0041",
+    "title": "Unimodal graceful cut profiles (historical C4)",
+    "state": "OPEN",
+    "kind": "conjecture",
+    "path": "research/open/OM-0041-unimodal-cut.md",
+    "sources": [
+      "M03 AG06 §0"
+    ],
+    "dependencies": [
+      "OM-0032"
+    ],
+    "reproduce": null
+  },
+  {
+    "id": "OM-0042",
+    "title": "Bounded checks for recovered historical mathematics",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0042-historical-expansion.md",
+    "sources": [
+      "RC2 independent local reproduction"
+    ],
+    "dependencies": [
+      "OM-0026",
+      "OM-0027",
+      "OM-0028",
+      "OM-0029",
+      "OM-0030",
+      "OM-0031",
+      "OM-0032",
+      "OM-0033",
+      "OM-0034",
+      "OM-0035",
+      "OM-0036",
+      "OM-0037",
+      "OM-0038",
+      "OM-0039",
+      "OM-0040"
+    ],
+    "reproduce": "python -m experiments.historical_checks"
+  },
+  {
+    "id": "OM-0043",
+    "title": "Constructive TWO-DIV witness checks",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0043-two-div-witnesses.md",
+    "sources": [
+      "RC2 independent implementation of OM-0018"
+    ],
+    "dependencies": [
+      "OM-0018",
+      "OM-0020"
+    ],
+    "reproduce": "python -m experiments.two_div_witnesses"
+  },
+  {
+    "id": "OM-0044",
+    "title": "A path attached at a zero port admits an alpha splice",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "lemma",
+    "path": "research/arguments/OM-0044-zero-port-path.md",
+    "sources": [
+      "M04 AG01 §2"
+    ],
+    "dependencies": [
+      "OM-0031"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0045",
+    "title": "A prescribed edge need not support either alpha splice orientation",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0045-prescribed-splice-cut.md",
+    "sources": [
+      "M04 AG01 §5"
+    ],
+    "dependencies": [
+      "OM-0031"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0046",
+    "title": "Cut gradient, triangular lower bound and alpha maximum",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "identity",
+    "path": "research/arguments/OM-0046-cut-gradient.md",
+    "sources": [
+      "M05 AG03 §§1–3"
+    ],
+    "dependencies": [
+      "OM-0032"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0047",
+    "title": "Moment agreement excludes small nonzero defect",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0047-moment-gap.md",
+    "sources": [
+      "M07 AG03 §§1–2"
+    ],
+    "dependencies": [
+      "OM-0038"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0048",
+    "title": "Two moment equalities allow defect three at arbitrary order",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0048-moment-truncation.md",
+    "sources": [
+      "M07 AG03 §3"
+    ],
+    "dependencies": [
+      "OM-0047"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0049",
+    "title": "Cyclotomic characterization of a given labeling",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0049-cyclotomic-certificate.md",
+    "sources": [
+      "M10 AG06 §§1–3"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0050",
+    "title": "Bad characteristic can give a false cyclotomic certificate",
+    "state": "REFUTED",
+    "kind": "counterexample",
+    "path": "research/barriers/OM-0050-bad-characteristic.md",
+    "sources": [
+      "M10 AG06 §3"
+    ],
+    "dependencies": [
+      "OM-0049"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0051",
+    "title": "Spectral energy and expected pair collisions",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "identity",
+    "path": "research/arguments/OM-0051-collision-energy.md",
+    "sources": [
+      "M10 AG06 §§4–5"
+    ],
+    "dependencies": [
+      "OM-0049"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0052",
+    "title": "Two-edge switches cannot preserve grace at fixed labels",
+    "state": "REFUTED",
+    "kind": "obstruction",
+    "path": "research/barriers/OM-0052-fixed-label-switch.md",
+    "sources": [
+      "M10 AG02 §§2–3"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0053",
+    "title": "Degree-preserving transport between named trees",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0053-degree-transport.md",
+    "sources": [
+      "M10 AG02 §§6 bis–6 ter"
+    ],
+    "dependencies": [
+      "OM-0052"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0054",
+    "title": "BFS parity ranks succeed exactly on caterpillars",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0054-bfs-rank.md",
+    "sources": [
+      "M09 AG08 §§1–3"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0055",
+    "title": "Strong grace and contraction of a perfect matching",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0055-strong-matching-lift.md",
+    "sources": [
+      "M12 AG04 §1 (classical Broersma–Hoede equivalence and counting refinement)"
+    ],
+    "dependencies": [
+      "OM-0034"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0056",
+    "title": "A balanced cut with two connected matched quotients",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "theorem",
+    "path": "research/arguments/OM-0056-joint-quotient.md",
+    "sources": [
+      "M16 AG03 §§1–2"
+    ],
+    "dependencies": [],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0057",
+    "title": "Intermediate-round finite checks",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0057-intermediate-checks.md",
+    "sources": [
+      "RC2 independent local reproduction of intermediate-round contracts"
+    ],
+    "dependencies": [
+      "OM-0044",
+      "OM-0045",
+      "OM-0046",
+      "OM-0047",
+      "OM-0048",
+      "OM-0049",
+      "OM-0050",
+      "OM-0051",
+      "OM-0052",
+      "OM-0053",
+      "OM-0054",
+      "OM-0055",
+      "OM-0056"
+    ],
+    "reproduce": "python -m experiments.intermediate_checks"
+  },
+  {
+    "id": "OM-0058",
+    "title": "Constructive strict Hall oracle for complementary ports",
+    "state": "PROOF_PENDING_REVIEW",
+    "kind": "algorithm",
+    "path": "research/arguments/OM-0058-strict-hall-constructor.md",
+    "sources": [
+      "RC2 independent implementation of OM-0009"
+    ],
+    "dependencies": [
+      "OM-0009"
+    ],
+    "reproduce": "python -m experiments.forest_constructor"
+  },
+  {
+    "id": "OM-0059",
+    "title": "Constructive forest witness checks",
+    "state": "FINITE_EVIDENCE",
+    "kind": "experiment",
+    "path": "research/evidence/OM-0059-forest-constructor.md",
+    "sources": [
+      "RC2 independent implementation of OM-0009"
+    ],
+    "dependencies": [
+      "OM-0058"
+    ],
+    "reproduce": "python -m experiments.forest_constructor"
+  }
+]

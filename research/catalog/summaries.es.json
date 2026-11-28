@@ -1,0 +1,242 @@
+{
+  "OM-0000": {
+    "title": "La conjetura de los árboles graciosos",
+    "scope": "El problema general permanece abierto."
+  },
+  "OM-0001": {
+    "title": "Independencia de las cuotas por divisor",
+    "scope": "Omitir una cuota puede aceptar una etiqueta no graciosa; no excluye otras etiquetas."
+  },
+  "OM-0002": {
+    "title": "Construcción de reserva en la raíz",
+    "scope": "Añade hojas suficientes; no garantiza que estén disponibles en el árbol original."
+  },
+  "OM-0003": {
+    "title": "Criterio de puertos sobre topología fija",
+    "scope": "Comprueba emparejamientos de puertos; no asegura compatibilidad aritmética."
+  },
+  "OM-0004": {
+    "title": "Barrera de reparación con defecto uno",
+    "scope": "Refuta una estrategia restringida a transposiciones manteniendo defecto pequeño."
+  },
+  "OM-0005": {
+    "title": "Cuota equilibrada de paridad",
+    "scope": "Satisface la cuota de dos, no todas las demás cuotas."
+  },
+  "OM-0006": {
+    "title": "Umbral exacto de reserva de hojas",
+    "scope": "Caracteriza la completación de una etiqueta consistente mediante hojas en la raíz."
+  },
+  "OM-0007": {
+    "title": "Etiquetas consistentes de rango cúbico",
+    "scope": "Argumento constructivo; consistencia con huecos no equivale a gracia."
+  },
+  "OM-0008": {
+    "title": "Comprobaciones acotadas de construcciones",
+    "scope": "Dominios finitos declarados, no un teorema universal."
+  },
+  "OM-0009": {
+    "title": "Saturación de bosques con puertos excedentes",
+    "scope": "Criterio de topología libre; no se puede imponer sin más una forma fija."
+  },
+  "OM-0010": {
+    "title": "Completación mediante cortes repetidos",
+    "scope": "Añade hojas con condiciones exactas; no elige siempre los padres deseados."
+  },
+  "OM-0011": {
+    "title": "Transiciones simétricas de clases por involución",
+    "scope": "Caracteriza y cuenta movimientos de clase; no resuelve toda reparación."
+  },
+  "OM-0012": {
+    "title": "Pruebas finitas de saturación, cortes e involuciones",
+    "scope": "Contrasta criterios con oráculos pequeños."
+  },
+  "OM-0013": {
+    "title": "Proyecciones modulares plegadas consecutivas",
+    "scope": "Reconstruye un histograma bajo ciertas proyecciones; no garantiza una etiqueta que las cumpla."
+  },
+  "OM-0014": {
+    "title": "Geometría y compatibilidad de cortes admisibles",
+    "scope": "Criterios estructurales; la existencia universal de un corte adecuado sigue abierta."
+  },
+  "OM-0015": {
+    "title": "Raíz cero en una familia de dos estrellas",
+    "scope": "Caracterización para esa familia y esas raíces, no cualquier árbol."
+  },
+  "OM-0016": {
+    "title": "Controles de módulos, cortes y raíces",
+    "scope": "Comprobaciones finitas en los dominios indicados."
+  },
+  "OM-0017": {
+    "title": "Cuotas simultáneas en cadenas de divisibilidad",
+    "scope": "Construcción para cadenas; no resuelve divisores incomparables."
+  },
+  "OM-0018": {
+    "title": "TWO-DIV: paridad y un divisor arbitrario",
+    "scope": "Argumento con bases exhaustivas; no certifica todas las cuotas impares simultáneas."
+  },
+  "OM-0019": {
+    "title": "Obstrucción al levantar parejas de residuos fijas",
+    "scope": "Refuta parejas fijas; TWO-DIV permite escogerlas."
+  },
+  "OM-0020": {
+    "title": "Controles de cadenas y dos bases de asignación",
+    "scope": "Bases finitas y comprobaciones de cocientes, separadas del argumento universal."
+  },
+  "OM-0021": {
+    "title": "Cuotas exactas de hojas en dos puertos",
+    "scope": "Determina cuotas de un núcleo fijo; no garantiza la existencia del núcleo."
+  },
+  "OM-0022": {
+    "title": "Comparación exhaustiva de dos puertos",
+    "scope": "Comparación acotada con un oráculo literal."
+  },
+  "OM-0023": {
+    "title": "Reconfiguración de tres puertos sin cota uniforme",
+    "scope": "Dos soluciones pueden requerir cambiar muchas conexiones; el contrato no cubre toda fibra de cuota."
+  },
+  "OM-0024": {
+    "title": "Rigidez de momentos en inserciones múltiples",
+    "scope": "Criterio bajo balance de conteo y cortes ascendentes, no inserciones arbitrarias."
+  },
+  "OM-0025": {
+    "title": "Controles de tres puertos e inserciones múltiples",
+    "scope": "Experimentos exactos de alcance finito."
+  },
+  "OM-0026": {
+    "title": "Coeficiente exacto que cuenta etiquetas graciosas",
+    "scope": "La fórmula no garantiza que el conteo sea positivo."
+  },
+  "OM-0027": {
+    "title": "Cancelación de un determinante con signo",
+    "scope": "Una suma nula no implica inexistencia de etiquetas graciosas."
+  },
+  "OM-0028": {
+    "title": "Conteo exacto por programación dinámica sin repeticiones",
+    "scope": "Método de coste potencialmente exponencial."
+  },
+  "OM-0029": {
+    "title": "Divisibilidad del conteo por órbitas de simetría",
+    "scope": "No establece que el conteo sea distinto de cero."
+  },
+  "OM-0030": {
+    "title": "Borrar una hoja y compactar puede destruir la gracia",
+    "scope": "Contraejemplo a la preservación por esa operación."
+  },
+  "OM-0031": {
+    "title": "Empalme alfa de bloques con puertos prescritos",
+    "scope": "Composición condicionada; no garantiza un corte universal."
+  },
+  "OM-0032": {
+    "title": "Intercambios consecutivos y perfil de cortes",
+    "scope": "Si preservan la gracia, conservan el perfil completo."
+  },
+  "OM-0033": {
+    "title": "Componente graciosa sin perfil unimodal",
+    "scope": "Refuta alcanzabilidad restringida, no la existencia de otra componente con perfil unimodal."
+  },
+  "OM-0034": {
+    "title": "Corona graciosa por duplicación de paridad",
+    "scope": "Extiende una semilla graciosa; no prueba que la semilla exista en todo árbol."
+  },
+  "OM-0035": {
+    "title": "Traslaciones de etiquetas consistentes",
+    "scope": "Criterio exacto de simetría; no garantiza compresión global."
+  },
+  "OM-0036": {
+    "title": "Realización arcoíris de una secuencia de grados",
+    "scope": "Una forma de oruga se fuerza bajo cierto orden de grados; no cualquier topología."
+  },
+  "OM-0037": {
+    "title": "Capacidad exacta de emparejamientos triangulares",
+    "scope": "Resuelve una capacidad de sumas, no una topología prescrita."
+  },
+  "OM-0038": {
+    "title": "Síndrome de paridad con defecto a lo sumo uno",
+    "scope": "Caracterización del defecto pequeño, no una reparación universal."
+  },
+  "OM-0039": {
+    "title": "Cuotas diádicas sin cercanía a la gracia",
+    "scope": "Incluso cuotas exactas de potencias de dos pueden dejar muchas diferencias repetidas."
+  },
+  "OM-0040": {
+    "title": "Compresión con orden fijo y rango exponencial",
+    "scope": "Refuta una estrategia que conserva el orden, no toda construcción consistente."
+  },
+  "OM-0041": {
+    "title": "Existencia de un perfil de cortes unimodal",
+    "scope": "Conjetura auxiliar abierta del proyecto (C4)."
+  },
+  "OM-0042": {
+    "title": "Verificación de resultados históricos recuperados",
+    "scope": "Pruebas de instancias, no validación universal."
+  },
+  "OM-0043": {
+    "title": "Construcción de testigos TWO-DIV",
+    "scope": "Verifica testigos producidos por un algoritmo de dos cuotas."
+  },
+  "OM-0044": {
+    "title": "Empalme alfa de un camino en puerto cero",
+    "scope": "Condicionado a una semilla con ese puerto extremo."
+  },
+  "OM-0045": {
+    "title": "Una arista prescrita puede impedir ambos empalmes",
+    "scope": "Refuta el uso de cualquier corte; no refuta la existencia de otro corte válido."
+  },
+  "OM-0046": {
+    "title": "Gradiente de cortes y envolvente triangular",
+    "scope": "Identidades necesarias y criterio alfa; no resuelven C4."
+  },
+  "OM-0047": {
+    "title": "Momentos correctos excluyen un defecto pequeño no nulo",
+    "scope": "Se exige que una misma etiqueta cumpla momentos y cota de defecto."
+  },
+  "OM-0048": {
+    "title": "Dos momentos permiten defecto tres",
+    "scope": "Familia infinita de etiquetas defectuosas, no de árboles no graciosos."
+  },
+  "OM-0049": {
+    "title": "Caracterización ciclotómica de una etiqueta",
+    "scope": "Certificado de una biyección dada; no construye necesariamente una."
+  },
+  "OM-0050": {
+    "title": "Falso certificado ciclotómico en mala característica",
+    "scope": "No se puede eliminar la condición de coprimalidad del módulo."
+  },
+  "OM-0051": {
+    "title": "Energía espectral y esperanza de colisiones",
+    "scope": "La esperanza puede no ser menor que uno aun para estrellas graciosas."
+  },
+  "OM-0052": {
+    "title": "Intercambios de dos aristas con etiquetas fijas",
+    "scope": "Dos aristas no bastan para conservar gracia; tres pueden bastar en ejemplos."
+  },
+  "OM-0053": {
+    "title": "Transporte entre árboles con grados por vértice iguales",
+    "scope": "Conectividad de topologías, no de estados graciosos."
+  },
+  "OM-0054": {
+    "title": "Rangos BFS por paridad y orugas",
+    "scope": "Clasifica únicamente el método restringido de rangos, no todos los árboles graciosos."
+  },
+  "OM-0055": {
+    "title": "Gracia fuerte y contracción de un matching perfecto",
+    "scope": "Equivalencia clásica; no demuestra universalidad por sí sola."
+  },
+  "OM-0056": {
+    "title": "Corte equilibrado y dos cocientes conectados",
+    "scope": "Existencia estructural, sin garantizar el levantamiento aritmético conjunto."
+  },
+  "OM-0057": {
+    "title": "Comprobaciones finitas de rondas intermedias",
+    "scope": "Contratos de momentos, composición y topología comprobados en dominios acotados."
+  },
+  "OM-0058": {
+    "title": "Constructor de bosques mediante Hall estricto",
+    "scope": "Produce una topología libre válida, no necesariamente la prescrita."
+  },
+  "OM-0059": {
+    "title": "Verificación del constructor forestal",
+    "scope": "Comparación exacta y casos generados; no prueba universal de GTC."
+  }
+}

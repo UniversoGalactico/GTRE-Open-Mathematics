@@ -1,0 +1,2 @@
+# The release manifest hashes exact bytes. Keep UTF-8 text line endings stable.
+* text eol=lf

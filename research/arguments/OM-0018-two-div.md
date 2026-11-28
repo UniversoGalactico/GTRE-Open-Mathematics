@@ -1,0 +1,81 @@
+# OM-0018 — Coupling parity with one arbitrary divisor (TWO-DIV)
+
+**State: PROOF_PENDING_REVIEW.** This is a newly written account of the historical M27 lateral argument, with independent exhaustive programs for its two finite bases. It is a computer-assisted argument for d=3 and d=5, not a formally verified theorem. The complete argument below still requires independent mathematical review and a priority search. GTC is not a consequence.
+
+## Contract
+
+For every tree T with n≥1 vertices and integer d≥1, there exists a bijective labeling f by 0,...,n−1 such that the number N_f(j) of edges whose absolute difference is divisible by j satisfies
+
+N_f(2)=floor((n−1)/2), and N_f(d)=floor((n−1)/d).
+
+The labeling may depend on d; no common labeling for all odd divisors is asserted.
+
+## 1. Preliminary cases and a short-tree base
+
+The parity construction in [OM-0005](OM-0005-parity.md) can be obtained by successively removing two leaf siblings or a pendant two-vertex path, then reinserting them with one vertex of each parity and exactly one edge crossing between parities. The residual tree on one or two vertices is labeled with distinct parities. Thus the two vertex parts have sizes ceil(n/2) and floor(n/2), and exactly floor(n/2) edges cross. This gives the d=1 case. For even d, [OM-0017](OM-0017-divisibility-chains.md) handles the chain 2|d (use one element when d=2).
+
+Fix odd d≥3. When n≤d the d-quota is automatically zero. When d<n≤2d, put r=n−d and m=floor(n/2). Exactly r pairs of distinct labels share a residue modulo d, namely (i,i+d) for 0≤i<r. Their parities differ. It suffices to form r disjoint cross-part pairs of vertices, with precisely one of those pairs an edge of T, then distribute these label pairs compatibly and assign unused labels within each parity. Let H be the graph of the m crossing edges of the parity construction. For r=1 choose any crossing edge. Otherwise n≥5.
+
+For odd n, make the parts equal of size m+1 using a dummy vertex. Fix one edge of H as a pair, and remove its two endpoints from the matching problem. The remaining m by m assignment matrix has at most m−1 forbidden cells (edges of H). Hall's condition holds for its complement: failure on s rows requires at least s(m−s+1)≥m forbidden cells. Match the remaining vertices across the parts, delete the pair using the dummy, and take r pairs including the fixed edge. For even n, if some two edges of H meet, fix one of these edges; at most m−2 forbidden cells remain in a square of size m−1. The same Hall bound applies. Otherwise H is a perfect matching, and the residual forbidden matching is avoided by a cyclic shift on the m−1≥2 remaining rows. The construction has one congruent edge modulo d and the desired parity quota. This proves the base on every order up to 2d.
+
+## 2. Two exact assignment-score lemmas
+
+Given a binary m by m matrix M and a permutation π, let S(π)=sum M[i,π(i)]. A target is called a gap when it lies between the minimum and maximum possible scores but no permutation attains it. A transposition of assigned columns changes S by at most two. Thus for a gap t there are two permutations differing by a transposition with scores t−1 and t+1. Renumber so the lower permutation is the diagonal and the transposition exchanges 1 and 2. We have M11=M22=0, M12=M21=1.
+
+If another diagonal cell Mkk=0, a transposition involving 1,k from the lower permutation would hit t if M1k+Mk1=1; hence these cells equal some x in {0,1}. Likewise M2k=Mk2=y. A 3-cycle on 1,2,k cannot add exactly one to the score; its contribution is 1+x+y, so x+y≥1. These four cells contain at least two ones.
+
+**Score 1.** For m≥3, if there are at most 2m−1 ones and 1 is a gap, the matrix is, up to independent row and column permutations, a full row and column of ones with their intersection zero and every other cell zero (the off-diagonal star).
+
+Indeed the lower permutation has score zero. The count just obtained is at least 2+2(m−2)=2m−2. The one remaining unit of slack cannot permit x=y=1 at any k. For any distinct k,l outside 1,2 the two off-diagonal entries must be equal by the transposition test; there cannot be two additional ones. If k has x=1,y=0 while l has x=0,y=1, the cycle assigning 1→l, l→k, k→2, 2→1 gives exactly one hit, impossible. All k therefore have the same type. This forces precisely the asserted star. Conversely, that pattern permits only scores zero and two. In particular if a matrix of size m≥3 has at most one 1 in every row and at least one 1, score one exists: its mean score over uniform permutations is at most one, a positive cell extends to a permutation, and it cannot be the exceptional star. We call this last observation the single-hit lemma.
+
+**Score 2.** If m≥3 and 2 is a gap, there are at least 3m−6 ones. The lower diagonal has exactly one positive position l outside 1,2. For every k outside 1,2,l the previous argument gives two ones involving k and 1,2. Transpose l,k from each of the lower and upper permutations. Since neither result can be 2, the sum Mlk+Mkl must be exactly one: the lower forbids sum two and the upper forbids sum zero. Count 2 cross cells, the single diagonal one and at least three ones for each of the m−3 other indices. Consequently no score-2 gap is possible with ≤2m ones when m≥7. At m=5 the same conclusion is obtained by the independent exhaustive checker [two_div_bases.cpp](../../experiments/two_div_bases.cpp): all subsets of at most ten of the 25 cells, 7,119,516 in total, are examined using all 120 permutations or stopping once score 2 is found. The checker asserts that no gap exists. No analogous statement is assumed for m=4 or m=6.
+
+## 3. Block interface lemma
+
+Let d=5 or d≥7. Let A,B have d vertices each; H is a bipartite forest on A∪B with h≤d edges. Each vertex in a nonempty subset R has a specified target color α(v) in 0,...,d−1, with at most one such anchored vertex in each component of H. Assume h+|R|≤2d, and when H has no edges, both parts contain anchors. There exist independent permutations of the colors on A and B with exactly two hits in total, where a hit is either an H edge with equal colors or an anchor assigned its target color. A color at an anchored vertex may contribute more than one hit when it also matches an H edge.
+
+If H is empty, apply the single-hit lemma to each part's anchor matrix. Otherwise split by matching number.
+
+### 3a. Matching number one
+
+H consists of a star with center v (say in B), neighbor set S in A, and isolated vertices. There is at most one anchor among v and S. Denote the anchor sets on the two parts by R_A,R_B.
+
+If R_B is nonempty, first color B with one anchor hit. If an anchored u belongs to S, v is not anchored. Fix its color c different from α(u) and from the target of one anchor in B; the remaining assignment problem of size d−1 retains at least one anchor cell and at most one per row, so choose exactly one hit there. If there is no anchored neighbor, use the single-hit lemma on B directly. Now for A, each neighbor contributes a cell in column c, and each anchor a target cell. These never coincide: there is at most one anchored neighbor and we have avoided its target. The binary matrix has between 1 and d+1 ones, because S∩R_A has size at most one. The mean is at most (d+1)/d<2, and the maximum is at least one. The exceptional score-1 star would have 2d−2>d+1 ones for d≥5. Thus one further hit can be chosen, giving two in total.
+
+If R_B is empty, R_A is nonempty. If H has one edge and the sole anchor is its neighbor in A, color both endpoints with that target; exactly two conditions hold. In all other cases choose c for v different from the target of an anchor in S, if present, and different from the target of one anchor outside S, if present. The A matrix again has at most d+1 ones without coincident conditions. It contains two ones in different rows and columns: choose a neighbor and an anchored vertex outside S if such an anchor exists; otherwise choose the anchored neighbor and another neighbor (there must be at least two). Hence its maximum is at least two, its minimum at most two by the mean, and the score-2 lemma yields two hits. No B anchor contributes.
+
+### 3b. Matching number at least two
+
+First try coloring A by a permutation P avoiding these prohibitions: at each u, forbid its own anchor target if anchored, and forbid the target of any neighboring B anchor if present. There is at most one prohibition per row, since distinct anchors cannot lie in one H component. A successful P has no anchor hit on A. The remaining B problem is binary because an H edge and a B anchor cannot occupy the same cell; the edge cells in each row are distinct by injectivity of P. The matrix has h+|R_B|≤2d ones. Two disjoint H edges give two disjoint positive cells, so the maximum score is at least two; the mean is at most two. The score-2 lemma applies.
+
+If no such P exists, Hall's theorem applied to the complementary matrix shows all d rows must forbid one and the same color α. Indeed there are at most d forbidden cells; a Hall obstruction on s rows requires s(d−s+1) cells, which exceeds d for 1<s<d. A wholly forbidden row is impossible, leaving a wholly forbidden column.
+
+**At least one A anchor.** Choose u0 in R_A, put P(u0)=α, and distribute the other colors arbitrarily. This gives precisely one A hit and no duplicated B cells (u0 cannot neighbor a B anchor). The B matrix now has at most 2d−1 ones, so its mean is below two, and its maximum is positive. Score 1 exists unless this matrix is the exceptional star, say with full off-diagonal row v and column β.
+
+In that exception v must be anchored. Otherwise it has H degree d−1, and because h≤d, at least d−2 neighbors have no H neighbor other than v. Each would need its own anchor to explain its forbidden α, violating the one-anchor-per-component assumption. Since v is anchored and has neighbors, its target is α. Its row has d−1 ones, so v has exactly d−2 neighbors. The nonneighbors are u0 and a vertex w of color β; the former is anchored and cannot neighbor v, and α and β are distinct because the row includes α but not β. No other nonisolated B vertex can be anchored: its target would have to be α to explain the prohibitions of its neighbors, whereas every row other than v has its only 1 in column β. Thus w must also be an A anchor (its prohibition needs an explanation); there are no other A anchors. The vertex u0 is isolated in H, for an edge at it would put a 1 in column α outside row v. The vertex w has a neighbor outside v, as otherwise H would have matching number one. Swap the colors of u0 and w. There is still one A hit, and no doubled B condition, because both vertices are anchored. Row v is unchanged, but a row outside v now has its 1 at α rather than β; all noncentral rows still have one 1. The unique row of weight d−1 is v, so the new pattern cannot be an off-diagonal star. Score 1 now exists on B, as required.
+
+**No A anchors.** Every A vertex must have a neighboring B anchor of target α. Since h≤d, every A vertex has exactly one H edge; H is a union of disjoint stars with anchored B centers, plus isolated B vertices. Let r≥2 count the centers and choose a center v of maximum degree s≥ceil(d/r). Assign α to one of its neighbors and to v; this gives two hits at v (edge and anchor). If r=2 and all isolated B vertices are anchored at a common color γ≠α, give γ to a second neighbor of v, possible because s≥ceil(d/2)≥3. Complete P arbitrarily. Remove the row v and column α from the remaining B assignment matrix; we seek zero hits. Other center rows have ones only in the colors of their neighbors (their anchor cell α has been removed); isolated rows have at most one 1. No row is full, as other centers have degree ≤floor(d/2)<d−1. No column is full: for r≥3 two remaining centers have disjoint neighbor-color sets, and for r=2 any full column would require every isolated row to be anchored at the same surviving color and the remaining center to have a neighbor of that color, excluded by the choice of γ. There are at most d−s+d−r=2d−(s+r)≤2d−5 ones, using d≥5 and r≥2. Failure of Hall on a square of size m=d−1 without a full forbidden row or column requires at least 2(m−1)=2d−4 forbidden cells (s'(m−s'+1) for 2≤s'≤m−1). This contradiction gives an assignment avoiding all remaining hits. The block lemma follows.
+
+**Finite base at d=3.** The same block statement (with d=3) is checked by [two_div_bases.py](../../experiments/two_div_bases.py): enumerate all subsets of at most three of the nine possible edges, and all assignments of six vertex anchor states (absent or one of 0,1,2). Such edge sets are forests since a bipartite cycle needs at least four edges. Filter the exact hypotheses including the empty-edge condition. For each of the 66,474 interfaces, test the 36 independent permutation pairs until the required two-hit count is found. All interfaces pass. This checks a finite lemma for every permitted interface, not just sampled trees.
+
+## 4. Induction for odd d
+
+For a tree of arbitrary order n, repeatedly prune the pairs from section 1, stopping at k=1+((n−1) mod 2d), so 1≤k≤2d. Label the base using section 1. Reinsert in groups of d pairs. Suppose the previous labeled tree has order q and correct quotas. Extend its parity coloring in the prescribed pair order. The new 2d vertices contain d of each parity, and the 2d new edges contain exactly d crossing edges. The induced forest on the new vertices has exactly one edge into the old connected tree from each component, by connectivity and acyclicity. Anchor its endpoint in the new forest at the old neighbor's residue modulo d. Let H consist only of crossing edges inside the new forest. Then h≤d, at most one anchor per H component, h+|R|≤2d (the latter counts a subset of new edges), and R is nonempty. If H is empty the components of the new forest are monochromatic; both parities occur and both have anchors. The block interface meets every hypothesis.
+
+Color the new vertices using the block lemma. The interval q,...,q+2d−1 contains every pair (parity, residue modulo d) exactly once because d is odd. Assign labels accordingly. Equal-parity edges within the new block cannot have equal residues, since each parity uses each color once. The congruent edges modulo d are therefore precisely the two hits of the block lemma, while exactly d edges have equal parity. Old labels do not change. Both quotas increase by their required increments under q→q+2d. Repetition proves the contract for all odd d, and the preliminary cases cover the rest. □ (pending review)
+
+## Reproduction and boundaries
+
+The [constructive reference](../../algorithms/two_div.py) implements the short-tree matching, parity pair restoration and block case split. It returns explicit labels satisfying the two quotas, independently checked before return. The assignment subroutine for score 0, 1 or 2 chooses at most two positive cells, then completes a zero-cell matching; this is polynomial for fixed target but not tuned for large d. The new bounded tests are recorded in [OM-0043](../evidence/OM-0043-two-div-witnesses.md).
+
+From the root directory:
+
+```sh
+python -m experiments.two_div_bases
+g++ -std=c++17 -O2 experiments/two_div_bases.cpp -o score2_check
+./score2_check
+```
+
+The second command is optional for ordinary Python use; it requires a C++17 compiler. It reproduces the finite order-five matrix certificate, not the symbolic case analysis. No private code or data is needed. The historical M27 implementation and its finite outputs were inspected separately; the above programs are fresh and use literal exhaustive enumeration.
+
+This argument does not handle two arbitrary incomparable odd divisors simultaneously. It does not imply that individual pairwise satisfiability yields simultaneous satisfiability of all quotas. A previous fixed-partition obstruction is logically compatible with TWO-DIV because the initial parity and the residue partitions here can be chosen together. The proof relies on Hall's marriage theorem, the elementary parity construction and Q-CHAIN, all with hypotheses given; it still requires review of every symbolic branch. No novelty, human peer review or proof-assistant verification is claimed.

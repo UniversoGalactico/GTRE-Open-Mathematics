@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.0 — Open Research Preview
+
+- Prepared from the approved RC2 content; activated the scoped licenses and release metadata. Mathematical states and arguments are unchanged.
+
 ## 0.1.0-rc2 — Open Research Preview candidate
 
 - 60 records, including 34 additions: 29 historical research records, one algorithmic reconstruction and four new reproduction records.

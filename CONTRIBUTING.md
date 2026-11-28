@@ -8,7 +8,7 @@
 
 Use the GitHub templates for a mathematical review or reproducibility issue when the public repository is available. A small, precise report is enough; do not provide private identifying information.
 
-Use the schema in `research/catalog/result_schema.json`. Add a concise Spanish title and scope in `research/catalog/summaries.es.json`; update the topic assignment in `build_index.py` for new IDs. A correction or exact counterexample is as welcome as a positive result. Before the initial public release, keep the review candidate private until the maintainer activates licensing and publication.
+Use the schema in `research/catalog/result_schema.json`. Add a concise Spanish title and scope in `research/catalog/summaries.es.json`; update the topic assignment in `build_index.py` for new IDs. A correction or exact counterexample is as welcome as a positive result.
 
 After editing an existing entry, run `python research/catalog/build_index.py` and the relevant tests. Only after review of the changed content, run `python research/catalog/check_integrity.py --refresh` and include the updated manifest in the same change. The manifest authenticates nothing by itself; releases may be compared to a trusted archive hash.
 

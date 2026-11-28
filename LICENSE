@@ -1,12 +1,7 @@
-DRAFT — LICENSE NOT ACTIVATED
+GTRE Open Mathematics — scoped licensing
 
-This release candidate is supplied for private review by the project maintainer.
-No blanket copyright license is granted by this preparatory document.
+Approved attribution: UniversoGalactico
 
-Proposed on approval by the relevant rights holders:
-  Code independently authored for the project: MIT.
-  Original documentation and mathematical exposition: CC BY 4.0.
-  Third-party material: its original license, if redistribution is authorized.
-
-See LICENSES/README.md for the proposed scope and approval gates.
-Do not treat the proposals as an effective license grant.
+Project-created code and configuration: MIT (LICENSES/MIT.txt).
+Original documentation and curated materials: CC BY 4.0 (LICENSES/CC-BY-4.0.md).
+See LICENSES/README.md for scope. No exclusive claim over mathematical facts or methods. Third-party terms apply independently.

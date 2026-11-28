@@ -2,7 +2,7 @@
 
 A tree is a connected graph without cycles; n vertices imply n−1 edges. In a graceful labeling, every integer from 0 to n−1 appears once on the vertices, and every positive difference from 1 to n−1 appears once on the edges. A four-vertex path can be labeled 0,3,1,2 in order: differences 3,2,1.
 
-From the candidate root, run `python -m unittest discover -s tests -v`. Then try:
+From the repository root, run `python -m unittest discover -s tests -v`. Then try:
 
 ```python
 from algorithms.trees import random_tree, all_labeled_trees

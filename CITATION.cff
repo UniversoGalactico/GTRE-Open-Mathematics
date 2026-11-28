@@ -2,10 +2,10 @@ cff-version: 1.2.0
 message: "Cite the release version and individual result ID; verify the scientific status."
 title: "GTRE Open Mathematics"
 type: software
-version: 0.1.0-rc2
+version: 0.1.0
 authors:
   - name: "UniversoGalactico"
-abstract: "AI-assisted mathematical research candidate on graceful tree labelings; no proof of the general conjecture is claimed."
+abstract: "AI-assisted mathematical research preview on graceful tree labelings; no proof of the general conjecture is claimed."
 keywords:
   - graph theory
   - graceful labeling

@@ -10,4 +10,4 @@ Indeed, a consistent core with largest label B uses n−1 positive labels. Add B
 
 **Equivalent universal obligations.** (i) Every rooted tree satisfies a(H,r)≤1. (ii) In every tree of order at least two, every vertex incident to a leaf can receive zero in a graceful labeling. From (i), remove one actual leaf adjacent to the proposed root and apply (i); if the minimum is zero, a further leaf with the next largest label preserves grace. From (ii), append one leaf to the prescribed root and apply (ii). Either assertion implies GTC by choosing a leaf's neighbor (the singleton is trivial). Neither follows here from GTC; both remain open in this project. The identity by itself proves neither.
 
-Historical census results in M28-IV are not reproduced by this candidate. OM-0007 provides a preliminary sufficient upper bound, not the optimal value.
+Historical census results in M28-IV are not reproduced by this release. OM-0007 provides a preliminary sufficient upper bound, not the optimal value.

@@ -1,6 +1,6 @@
 # GTRE Open Mathematics
 
-**v0.1.0-rc2 · Versión preliminar de investigación abierta · candidata pendiente de autorización**
+**v0.1.0 · Versión preliminar de investigación abierta**
 
 Colección de investigación matemática asistida por IA sobre etiquetados graciosos de árboles. Puedes aprender, ejecutar verificaciones exactas o continuar una investigación sin GPU, suscripción de IA ni servicios privados.
 
@@ -36,4 +36,4 @@ El catálogo reúne 60 registros: argumentos pendientes de revisión, resultados
 
 [Catálogo completo](research/catalog/INDEX.es.md) · [Contribuir o reportar un error](CONTRIBUTING.md) · [Cómo citar](CITATION.cff)
 
-La colección es selectiva: no incluye archivos históricos brutos, conversaciones, bancos masivos de IA ni datos privados. La publicación y la activación de licencias requieren aprobación del titular de los derechos; consulta [licencias](LICENSES/README.md).
+La colección es selectiva: no incluye archivos históricos brutos, conversaciones, bancos masivos de IA ni datos privados. Consulta el [alcance de las licencias](LICENSES/README.md) para reutilizar el contenido.

@@ -1,6 +1,6 @@
 # GTRE Open Mathematics
 
-**v0.1.0-rc2 · Open Research Preview · candidate awaiting release approval**
+**v0.1.0 · Open Research Preview**
 
 An AI-assisted, reproducible research collection on graceful tree labelings: learn the problem, run exact checks, or investigate a mathematical argument. No private service, GPU or AI subscription is required.
 
@@ -36,4 +36,4 @@ This preview contains 60 catalog records: written arguments awaiting independent
 
 [Complete catalog](research/catalog/INDEX.md) · [Contribute or report a mathematical error](CONTRIBUTING.md) · [Cite a result](CITATION.cff)
 
-The preview is intentionally selective; original archives, massive model-output banks and private data are not distributed. It is awaiting rights-holder approval and license activation; see [licensing](LICENSES/README.md). The preparation agent has not published it.
+The preview is intentionally selective; original archives, massive model-output banks and private data are not distributed. See the [licensing scope](LICENSES/README.md) for reuse terms.

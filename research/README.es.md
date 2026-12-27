@@ -20,3 +20,7 @@ Elige una pregunta, no una lista enorme de archivos. Los enlaces ofrecen un punt
 - [Evidencia finita](evidence/README.md) y [barreras](barriers/README.md): qué se comprobó y qué no funcionó.
 
 El [mapa detallado en español](../docs/learn/RESEARCH_MAP.es.md) explica el alcance de cada argumento. Para procesamiento automatizado utiliza [results.json](catalog/results.json) y su [esquema](catalog/result_schema.json), no un corpus masivo de conversaciones. Consulta la [bibliografía](references/BIBLIOGRAPHY.md) antes de afirmar novedad.
+
+## Nuevo suplemento (27/12/2026)
+
+[Estudios de árboles graciosos y herramientas reproducibles](../studies/README.md). Separado del catálogo histórico de 60 registros.

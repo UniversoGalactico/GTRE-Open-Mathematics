@@ -20,3 +20,7 @@ Choose a question, not a file dump. The links below are an entry point to each t
 - [Finite evidence](evidence/README.md) separates executable checks from proofs. [Barrier collection](barriers/README.md) preserves negative results.
 
 For automated processing, use [results.json](catalog/results.json), the [schema](catalog/result_schema.json) and stable IDs. No massive historical model-output bank is included. Use [the bibliography](references/BIBLIOGRAPHY.md) before making novelty claims.
+
+## New research supplement (2026-12-27)
+
+[Graceful-tree studies and reproducible tools](../studies/README.md). Separate from the historical 60-record catalog.

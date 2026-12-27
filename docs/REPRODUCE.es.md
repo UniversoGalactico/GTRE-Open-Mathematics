@@ -37,3 +37,7 @@ El primer comando comprueba un ejemplo de cuatro vértices; el segundo ejecuta r
 Todos son experimentos finitos y deterministas en sus dominios declarados. No son pruebas universales. El verificador C++ de matrices de orden cinco es opcional; sigue las instrucciones en [la guía inglesa](REPRODUCE.md) si quieres reproducirlo.
 
 Consulta el [catálogo](../research/catalog/INDEX.es.md) para contratos y dependencias. Puedes comprobar la integridad de los archivos con `python research/catalog/check_integrity.py`, y regenerar el índice con `python research/catalog/build_index.py`.
+
+## Suplemento de investigación (27/12/2026)
+
+Consulta [studies/README.md](../studies/README.md) y las instrucciones de cada estudio. Python 3.11+, compilador C++17 para las búsquedas y Lean 4.12.0 para las pruebas formales. Comprueba el manifiesto antes de generar archivos de compilación.

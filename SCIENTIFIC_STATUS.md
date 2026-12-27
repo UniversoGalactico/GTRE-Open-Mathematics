@@ -13,7 +13,7 @@ Every catalog record has one primary state. Supporting evidence and the scope of
 | OPEN | Explicitly stated unresolved proposition or obligation | A promise that a proof exists |
 | INCONCLUSIVE | Evidence, meaning, validity or dependencies are insufficient to classify more strongly | Automatically assigning a negative result |
 
-No result in this release claims formal verification or independent human academic peer review. Internal AI-based mathematical checks and fresh finite tests are identified as such. No claim of originality is implicit in any state. A refuted auxiliary strategy is not a refutation of GTC.
+No result in the original 60-record catalog claims formal verification or independent human academic peer review. The separate [2026-12-27 research supplement](studies/README.md) documents the specific auxiliary statements checked in Lean 4.12.0, bounded computational evidence, and remaining limitations; it does not claim human peer review or establish priority. Internal AI-based mathematical checks and fresh finite tests are identified as such. No claim of originality is implicit in any state. A refuted auxiliary strategy is not a refutation of GTC.
 
 **GTC: OPEN.** See [OM-0000](research/open/GTC.md).
 

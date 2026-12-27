@@ -30,6 +30,10 @@ python -m experiments.demo
 
 El ejemplo verifica un camino, busca una etiqueta pequeña y cuenta sus soluciones. Las pruebas rápidas se ejecutan con `python -m unittest discover -s tests -v`. Las verificaciones extensas son opcionales.
 
+## Suplemento de investigación (27/12/2026)
+
+[Tres estudios reproducibles](studies/README.md): conteo exacto de etiquetados de estrellas dobles, barrera formal a la inserción sucesiva de hojas, y contraejemplo a una variante reforzada de 2011 junto con un buscador y verificador de certificados. La GTC general sigue abierta. El catálogo histórico de 60 registros no cambia.
+
 ## Alcance de la versión
 
 El catálogo reúne 60 registros: argumentos pendientes de revisión, resultados negativos, evidencia finita y dos problemas abiertos. **No contiene una demostración de GTC ni se presenta como investigación revisada por pares.** Cada resultado aclara su contrato y sus límites.

@@ -54,3 +54,7 @@ On Windows use `score2_check.exe` as the output and `.\score2_check.exe` to exec
 - [Complete catalog](../research/catalog/INDEX.md) gives the exact commands attached to each result.
 
 A green CI means the scripted checks passed, not that every mathematical argument is correct. For independent reproduction use a clean extraction; inspect code from outside this collection before running it.
+
+## Research supplement (2026-12-27)
+
+See [studies/README.md](../studies/README.md) and individual instructions for separate scripts and proof reproduction. Python 3.11+, a C++17 compiler for the optional search, and Lean 4.12.0 for formal proofs. Run the repository manifest check before building generated artifacts.

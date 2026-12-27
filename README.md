@@ -30,6 +30,10 @@ python -m experiments.demo
 
 The demonstration checks a graceful path, finds a small labeling and counts solutions exactly. Run `python -m unittest discover -s tests -v` for the quick regression suite. Longer experiments and the optional C++17 checker are listed in the [reproduction guide](docs/REPRODUCE.md).
 
+## Research supplement (2026-12-27)
+
+[Three reproducible graceful-tree studies](studies/README.md): exact double-star label counts, a formally checked obstruction to leaf-by-leaf insertion, and a counterexample to a strengthened 2011 conjecture with a new search/certificate tool. The general GTC remains open. The historical catalog of 60 records is unchanged.
+
 ## What to expect
 
 This preview contains 60 catalog records: written arguments awaiting independent review, reproducible negative results, finite evidence, and two open questions. **No result here is presented as a proof of GTC, as peer-reviewed research, or as a claim of literature priority.** Read individual contracts and limitations before citing them.
